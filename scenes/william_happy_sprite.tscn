@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dxxvefglsklyd"]
 
-[ext_resource type="Texture2D" uid="uid://cbq4y3x6ek88q" path="res://graphics/william_happy.png" id="1_6b1p7"]
+[ext_resource type="Texture2D" uid="uid://dt1oquvq78t3s" path="res://graphics/william_normal.png" id="1_nfivj"]
 
 [node name="WilliamHappySprite" type="TextureRect" unique_id=697537623]
 anchors_preset = 15
@@ -12,6 +12,6 @@ offset_right = -1041.0
 offset_bottom = -540.8999
 grow_horizontal = 2
 grow_vertical = 2
-texture = ExtResource("1_6b1p7")
+texture = ExtResource("1_nfivj")
 expand_mode = 1
 stretch_mode = 5

@@ -45,6 +45,7 @@
 [ext_resource type="Texture2D" uid="uid://dwrufeu0jgxoe" path="res://graphics/fireplace.png" id="43_a2ko4"]
 [ext_resource type="Script" uid="uid://ykyxqppojb7w" path="res://scenes/fireplace.gd" id="44_beagi"]
 [ext_resource type="Texture2D" uid="uid://ibvg4gq82mjw" path="res://graphics/ink.png" id="45_rtjy2"]
+[ext_resource type="Texture2D" uid="uid://cunb1dnamkwxu" path="res://graphics/ritual_book.png" id="46_g20ww"]
 
 [node name="ACT2" type="Node2D" unique_id=1426360670]
 script = ExtResource("1_q4nno")
@@ -364,21 +365,25 @@ stretch_mode = 5
 
 [node name="jewelry_box" parent="parent\'s_bedroom" unique_id=1345098143 instance=ExtResource("14_iharj")]
 layout_mode = 0
-offset_left = 861.0
-offset_top = 417.0
-offset_right = 938.8629
-offset_bottom = 464.61264
+offset_left = 706.0
+offset_top = 327.0
+offset_right = 767.0
+offset_bottom = 363.0
 texture_normal = ExtResource("34_33ww8")
 item_id = "jewelry_box"
+button_interaction = "inspect"
 
 [node name="poem" parent="parent\'s_bedroom" unique_id=1795484812 instance=ExtResource("14_iharj")]
 layout_mode = 0
-offset_left = 802.0
-offset_top = 483.0
-offset_right = 886.0
-offset_bottom = 556.0
+offset_left = 773.99994
+offset_top = 346.0
+offset_right = 838.6929
+offset_bottom = 364.08
+rotation = 0.009073913
 texture_normal = ExtResource("35_vu6g4")
+stretch_mode = 0
 item_id = "poem"
+button_interaction = "inspect"
 
 [node name="necklace" parent="parent\'s_bedroom" unique_id=764672888 instance=ExtResource("14_iharj")]
 layout_mode = 0
@@ -435,10 +440,10 @@ button_interaction = "inspect"
 
 [node name="knife" parent="distorted_kids_room" unique_id=511602231 instance=ExtResource("14_iharj")]
 layout_mode = 0
-offset_left = 1966.7292
-offset_top = 349.81406
-offset_right = 2248.416
-offset_bottom = 663.1925
+offset_left = 2021.7312
+offset_top = 178.2386
+offset_right = 2303.418
+offset_bottom = 491.617
 scale = Vector2(1, 0.5)
 texture_normal = ExtResource("19_cxdll")
 item_id = "knife"
@@ -467,6 +472,16 @@ stretch_mode = 5
 script = ExtResource("6_to5tw")
 
 [node name="dimmer" parent="distorted_kids_room/door" unique_id=1123873838 instance=ExtResource("7_nxid3")]
+
+[node name="charles_key" parent="distorted_kids_room" unique_id=1177778486 instance=ExtResource("14_iharj")]
+layout_mode = 0
+offset_left = 520.01654
+offset_top = -198.22797
+offset_right = 628.3533
+offset_bottom = -96.61531
+texture_normal = ExtResource("15_wsk32")
+item_id = "charles_key"
+usable = true
 
 [node name="flashback_4" type="TextureRect" parent="." unique_id=582889705]
 visible = false
@@ -519,10 +534,11 @@ item_id = "ritual_book_after"
 
 [node name="ritual_book_before" parent="office" unique_id=930224205 instance=ExtResource("14_iharj")]
 layout_mode = 0
-offset_left = 948.3636
-offset_top = 566.36566
-offset_right = 1013.3636
-offset_bottom = 628.36566
+offset_left = 1106.7019
+offset_top = 569.69714
+offset_right = 1211.7053
+offset_bottom = 636.32837
+texture_normal = ExtResource("46_g20ww")
 item_id = "ritual_book_before"
 usable = true
 
@@ -537,30 +553,30 @@ usable = true
 
 [node name="blood" parent="office" unique_id=843266833 instance=ExtResource("14_iharj")]
 layout_mode = 0
-offset_left = 2048.3984
-offset_top = 236.54095
-offset_right = 2138.399
-offset_bottom = 331.49054
+offset_left = 2075.066
+offset_top = 264.85922
+offset_right = 2165.0664
+offset_bottom = 359.8088
 texture_normal = ExtResource("40_knl86")
 item_id = "blood"
 usable = true
 
 [node name="necklace" parent="office" unique_id=1648064381 instance=ExtResource("14_iharj")]
 layout_mode = 0
-offset_left = 2043.3984
-offset_top = 513.06067
-offset_right = 2137.3984
-offset_bottom = 600.06067
+offset_left = 2070.066
+offset_top = 541.379
+offset_right = 2164.066
+offset_bottom = 628.379
 texture_normal = ExtResource("36_f106q")
 item_id = "necklace"
 usable = true
 
 [node name="water_vial" parent="office" unique_id=56129112 instance=ExtResource("14_iharj")]
 layout_mode = 0
-offset_left = 2050.0654
-offset_top = 666.3125
-offset_right = 2140.0654
-offset_bottom = 771.7179
+offset_left = 2076.733
+offset_top = 694.63086
+offset_right = 2166.733
+offset_bottom = 800.03625
 scale = Vector2(1, 0.74)
 texture_normal = ExtResource("30_63gg1")
 item_id = "water_vial"
@@ -568,15 +584,16 @@ usable = true
 
 [node name="the_verse" parent="office" unique_id=560186646 instance=ExtResource("14_iharj")]
 layout_mode = 0
-offset_left = 2145.0684
-offset_top = 404.78485
-offset_right = 2210.0684
-offset_bottom = 466.78485
+offset_left = 2171.7358
+offset_top = 433.10312
+offset_right = 2236.7358
+offset_bottom = 495.10318
 texture_normal = ExtResource("22_7yr81")
 item_id = "the_verse"
 usable = true
 
 [node name="Button" type="Button" parent="office" unique_id=1392154063]
+visible = false
 layout_mode = 0
 offset_right = 8.0
 offset_bottom = 8.0

@@ -64,13 +64,13 @@
 		{
 		  "text": "Is that what you tell yourself to sleep at night, Will? ",
 		  "pacing": 0.06,
-		  "style": "ominous",
+		  "style": "normal",
 		  "pause_after": 0.2
 		},
 		{
 		  "text": "That I simply vanished? ",
 		  "pacing": 0.06,
-		  "style": "ominous",
+		  "style": "normal",
 		  "pause_after": 0.2
 		},
 		{
@@ -82,7 +82,7 @@
 		{
 		  "text": "We were standing right beside your bedroom window, weren't we? ",
 		  "pacing": 0.055,
-		  "style": "ominous",
+		  "style": "normal",
 		  "pause_after": 0.4
 		}
 	  ]
@@ -92,12 +92,28 @@
 	  "custom_event_name": "[THE ROOM WALLS BEGIN TO WARP AND DARKEN AT THE EDGES]"
 	},
 	{
+		"name": "UnloadSprite",
+		"speaker": "Nathaniel"
+	},
+	{
 	  "name": "PlaySoundEffect",
 	  "path": "res://audio/Rain Sound.wav"
 	},
 	{
-		"name": "UnloadSprite",
-		"speaker": "Nathaniel"
+		  "name": "LoadText",
+	  "speaker": "Narrator",
+	  "segments": [
+		{
+		  "text": "The room walls begin to warp and darken at the edges as the sound of rain fills William’s ears. ",
+		  "pacing": 0.065,
+		  "style": "narration",
+		  "pause_after": 0.3
+		}
+	  ]
+	},
+	{
+	  "name": "PlaySoundEffect",
+	  "path": "res://audio/Rain Sound.wav"
 	},
 	{
 	  "name": "Flashback",
@@ -113,24 +129,12 @@
 	},
 	{
 	  "name": "LoadText",
-	  "speaker": "???",
-	  "segments": [
-		{
-		  "text": "???",
-		  "pacing": 0.5,
-		  "style": "thought",
-		  "pause_after": 0.3
-		}
-	  ]
-	},
-	{
-	  "name": "LoadText",
 	  "speaker": "Nathaniel",
 	  "segments": [
 		{
 		  "text": "You didn't just let me fall, Will. ",
 		  "pacing": 0.065,
-		  "style": "ominous",
+		  "style": "normal",
 		  "pause_after": 0.3
 		},
 		{
@@ -160,6 +164,30 @@
 	{
 	  "name": "Special",
 	  "custom_event_name": "[AFTER A MOMENT OF SILENCE, WILLIAM BENDS DOWN WITH A TREMBLING HAND, THEN TURNS BACK TO SEARCH THE SECRET ROOM]"
-	}
+	},
+	{
+	  "name": "LoadText",
+	  "speaker": "Narrator",
+	  "segments": [
+		{
+		  "text": "As William watches, the silent flames consuming Nathaniel’s figure begin to flicker and thin out like dying smoke. Slowly, Nathaniel’s burning silhouette dissolves into the shadows of the corridor until nothing remains but the faint, lingering smell of kerosene and ash in the freezing air. ",
+		  "pacing": 0.06,
+		  "style": "narration",
+		  "pause_after": 0.3
+		},
+		{
+		  "text": "William clutches his chest, backing away in terror against the heavy oak door. ",
+		  "pacing": 0.06,
+		  "style": "narration",
+		  "pause_after": 0.3
+		},
+		{
+		  "text": "Silence falls over the room once more, William bends down with a trembling hand, he turns back to search the secret room. ",
+		  "pacing": 0.06,
+		  "style": "narration",
+		  "pause_after": 0.3
+		}
+	  ]
+	},
   ]
 }

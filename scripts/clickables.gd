@@ -24,6 +24,9 @@ func _ready():
 
 func _on_pressed():
 	print("pressed")
+	if item_id == "poem" or item_id == "the_verse" or item_id == "letter_to_william":
+		AudioManager.play_sfx("res://audio/Book Page Turn.wav")
+	
 	#print("pressed: ", interaction)
 	if button_interaction == "get":
 		if condition == InventoryUi.using_item:

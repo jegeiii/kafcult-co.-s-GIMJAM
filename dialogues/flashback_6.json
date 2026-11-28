@@ -7,18 +7,6 @@
   "events": [
 	{
 	  "name": "LoadText",
-	  "speaker": "???",
-	  "segments": [
-		{
-		  "text": "???",
-		  "pacing": 0.5,
-		  "style": "thought",
-		  "pause_after": 0.3
-		}
-	  ]
-	},
-	{
-	  "name": "LoadText",
 	  "speaker": "Narrator",
 	  "segments": [
 		{
@@ -612,6 +600,10 @@
 		  "pause_after": 0
 		}
 	  ]
+	},
+	{
+	  "name": "PlaySoundEffects",
+	  "path": "res://audio/Glass Shatter.wav"
 	},
 	{
 	  "name": "LoadText",

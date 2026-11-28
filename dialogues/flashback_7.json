@@ -17,18 +17,6 @@
 	  "custom_event_name": "[SHOW DINING HALL WITH A LONG WOODEN TABLE SET WITH CANDLES AND WINE GLASSES, INCLUDING ONE EMPTY CHAIR NEXT TO CHARLES]"
 	},
 	{
-	  "name": "LoadText",
-	  "speaker": "???",
-	  "segments": [
-		{
-		  "text": "???",
-		  "pacing": 0.5,
-		  "style": "ominous",
-		  "pause_after": 1.0
-		}
-	  ]
-	},
-	{
 		"name": "PlaySoundEffect",
 		"path": "res://audio/Rain Sound.wav"
 	},
@@ -37,11 +25,17 @@
 	  "speaker": "Narrator",
 	  "segments": [
 		{
-		  "text": "Heavy rain beats against the tall windows of the dining hall. A long wooden table is set with candles and wine glasses, with one empty chair right next to Charles. ",
+		  "text": "Heavy rain beats against the tall windows of the dining hall.",
 		  "pacing": 0.05,
 		  "style": "narration",
 		  "pause_after": 0.4
-		}
+		},
+		{
+		  "text": "A long wooden table is set with candles and wine glasses, with one empty chair right next to Charles.",
+		  "pacing": 0.05,
+		  "style": "narration",
+		  "pause_after": 0.4
+		},
 	  ]
 	},
 	{
@@ -53,7 +47,13 @@
 		  "pacing": 0.05,
 		  "style": "narration",
 		  "pause_after": 0.6
-		}
+		},
+		{
+		  "text": "Charles stands at the head of the table, holding up a glass bottle of dark red wine. Behind him, Clara, looking pale and tired, pours the wine for Margaret, Diana, and the rest of the staff. ",
+		  "pacing": 0.05,
+		  "style": "narration",
+		  "pause_after": 0.6
+		},
 	  ]
 	},
 	{
@@ -95,9 +95,21 @@
 	  "speaker": "Narrator",
 	  "segments": [
 		{
-		  "text": "None of them know that Charles has mixed a heavy dose of sleeping drugs. Margaret drinks hers quickly, her hands shaking. ",
+		  "text": "None of them know that Charles has mixed a heavy dose of sleeping drugs. ",
 		  "pacing": 0.05,
 		  "style": "ominous",
+		  "pause_after": 0.5
+		}
+	  ]
+	},
+	{
+	  "name": "LoadText",
+	  "speaker": "Narrator",
+	  "segments": [
+		{
+		  "text": "Margaret drinks hers quickly, her hands shaking. ",
+		  "pacing": 0.05,
+		  "style": "narration",
 		  "pause_after": 0.5
 		}
 	  ]
@@ -117,7 +129,7 @@
 		{
 		  "text": "Thirty minutes later, the dining hall goes completely silent. One by one, Margaret and the servants slump over the table or fall onto the floor in a deep sleep. ",
 		  "pacing": 0.05,
-		  "style": "ominous",
+		  "style": "narration",
 		  "pause_after": 0.6
 		}
 	  ]
@@ -133,20 +145,18 @@
 		{
 		  "text": "Charles stands alone among the unconscious bodies, breathing hard, his eyes locked on his family painting. ",
 		  "pacing": 0.05,
-		  "style": "ominous",
+		  "style": "narration",
 		  "pause_after": 0.6
 		}
 	  ]
 	},
 	{
-	  "name": "Special",
-	  "custom_event_name": "[CUT TO WILLIAM'S BEDROOM UPSTAIRS]"
+	  "name": "UnoadSprite",
+	  "speaker": "Charles",
 	},
 	{
-	  "name": "LoadSprite",
-	  "speaker": "William",
-	  "expression": "normal",
-	  "position": "center"
+	  "name": "Special",
+	  "custom_event_name": "[CUT TO WILLIAM'S BEDROOM UPSTAIRS]"
 	},
 	{
 	  "name": "Special",
@@ -165,6 +175,11 @@
 	  ]
 	},
 	{
+	  "name": "ChangeBackground",
+	  "path": "res://graphics/transition.png",
+	  "receiver": "FlashbackVII/CanvasLayer/SceneBackground"
+	},
+	{
 	  "name": "PlaySoundEffect",
 	  "path": "[HEAVY DRAGGING SOUND ECHOING UP FROM THE MAIN STAIRS]"
 	},
@@ -175,16 +190,10 @@
 		{
 		  "text": "Suddenly, a heavy dragging sound echoes up from the main stairs below. A strong, foul smell of sulfur, blood, and dirty lake water creeps under the crack of his bedroom door. ",
 		  "pacing": 0.05,
-		  "style": "ominous",
+		  "style": "narration",
 		  "pause_after": 0.5
 		}
 	  ]
-	},
-	{
-	  "name": "LoadSprite",
-	  "speaker": "William",
-	  "expression": "normal",
-	  "position": "center"
 	},
 	{
 	  "name": "LoadText",
@@ -209,10 +218,15 @@
 		{
 		  "text": "William creeps quietly down the stairs toward the main hall, following the wet drag marks smeared across the wooden floor. ",
 		  "pacing": 0.05,
-		  "style": "ominous",
+		  "style": "narration",
 		  "pause_after": 0.5
 		}
 	  ]
+	},
+	{
+	  "name": "ChangeBackground",
+	  "path": "res://graphics/secret_room.png",
+	  "receiver": "FlashbackVII/CanvasLayer/SceneBackground"
 	},
 	{
 	  "name": "Special",
@@ -225,7 +239,7 @@
 		{
 		  "text": "Through the half-open doors of the ritual room, a strange, sickly yellow light flickers on the stone walls. William peeks through the gap. ",
 		  "pacing": 0.05,
-		  "style": "ominous",
+		  "style": "narration",
 		  "pause_after": 0.5
 		}
 	  ]
@@ -239,11 +253,17 @@
 	  "speaker": "Narrator",
 	  "segments": [
 		{
-		  "text": "In the middle of the stone floor, a blank canvas stands in front of a freshly painted Yellow Sign. Around the edge of the circle lie the unconscious bodies of Margaret, Clara, and the servants, all except one empty spot. ",
+		  "text": "In the middle of the stone floor, a blank canvas stands in front of a freshly painted Yellow Sign. Around the edge of the circle lie the unconscious bodies of Margaret, Clara, and the servants, ",
+		  "pacing": 0.05,
+		  "style": "narration",
+		  "pause_after": 0.6
+		},
+		{
+		  "text": "all except one empty spot. ",
 		  "pacing": 0.05,
 		  "style": "ominous",
 		  "pause_after": 0.6
-		}
+		},
 	  ]
 	},
 	{
@@ -275,7 +295,7 @@
 		{
 		  "text": "Everything is set. Only the final piece remains. He must be in place before the first stroke is painted... ",
 		  "pacing": 0.1,
-		  "style": "ominous",
+		  "style": "normal",
 		  "pause_after": 0.6
 		}
 	  ]
@@ -287,16 +307,10 @@
 		{
 		  "text": "Charles turns sharply toward the doorway, intending to go upstairs and drag William down to complete the circle—and freezes as he spots William’s pale face peeking through the gap. ",
 		  "pacing": 0.05,
-		  "style": "ominous",
+		  "style": "narration",
 		  "pause_after": 0.5
 		}
 	  ]
-	},
-	{
-	  "name": "LoadSprite",
-	  "speaker": "Charles",
-	  "expression": "normal",
-	  "position": "center"
 	},
 	{
 	  "name": "LoadText",
@@ -313,7 +327,7 @@
 	{
 	  "name": "LoadSprite",
 	  "speaker": "William",
-	  "expression": "normal",
+	  "expression": "surprised",
 	  "position": "left"
 	},
 	{
@@ -323,7 +337,7 @@
 		{
 		  "text": "Pure terror grips William’s chest. Seeing his mother and sister lying motionless on the floor and his father lunging at him with a bloodied knife and a blank mask, William thought that Charles has completely lost his mind. ",
 		  "pacing": 0.05,
-		  "style": "ominous",
+		  "style": "narration",
 		  "pause_after": 0.6
 		}
 	  ]
@@ -338,7 +352,7 @@
 	},
 	{
 	  "name": "PlaySoundEffect",
-	  "path": "[KITCHEN DOORS BURSTING OPEN]"
+	  "path": "res://audio/Door Unlocking.wav"
 	},
 	{
 	  "name": "LoadText",
@@ -347,7 +361,7 @@
 		{
 		  "text": "William stumbles back, turns, and runs blindly down the back hallway—bursting through the kitchen doors out into the pouring rain. ",
 		  "pacing": 0.05,
-		  "style": "emphasis",
+		  "style": "narration",
 		  "pause_after": 0.5
 		}
 	  ]
@@ -363,7 +377,7 @@
 		{
 		  "text": "Behind him, Charles’s angry shouts echo through the empty halls, quickly drowned out by the wind and thunder. William runs into the pitch-black forest, his boots slipping in the mud as he crosses the flooded stone bridge leading out of Blackwood Hollow. ",
 		  "pacing": 0.05,
-		  "style": "ominous",
+		  "style": "narration",
 		  "pause_after": 0.6
 		}
 	  ]
@@ -379,10 +393,18 @@
 		{
 		  "text": "He keeps running until the dark shape of Blackwood Manor disappears into the fog behind him, leaving his family, his guilt, and his home. ",
 		  "pacing": 0.05,
-		  "style": "ominous",
+		  "style": "narration",
 		  "pause_after": 0.7
 		}
 	  ]
-	}
+	},
+	{
+	  "name": "UnloadSprite",
+	  "speaker": "William"
+	},
+	{
+	  "name": "UnloadSprite",
+	  "speaker": "Charles"
+	},
   ]
 }

@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="CharacterSprites" format=3 uid="uid://dxh6oquyq8jdv"]
+
+[ext_resource type="Script" uid="uid://umwev17o1x3g" path="res://resource/character_sprites.gd" id="1_00onj"]
+
+[resource]
+script = ExtResource("1_00onj")
+character_name = "Diana"
+character_normal = "res://scenes/diana_normal_sprite.tscn"
+character_happy = "res://scenes/diana_normal_sprite.tscn"
+character_surprised = "res://scenes/diana_normal_sprite.tscn"
+character_angry = "res://scenes/diana_normal_sprite.tscn"
+character_sad = "res://scenes/diana_normal_sprite.tscn"
+metadata/_custom_type_script = "uid://umwev17o1x3g"

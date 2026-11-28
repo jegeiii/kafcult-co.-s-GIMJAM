@@ -7,7 +7,11 @@
   "events": [
 	{
 	  "name": "PlaySoundEffect",
-	  "path": "res://audio/Footsteps.wav"
+	  "path": "res://audio/Footsteps Hurry.wav"
+	},
+	{
+	  "name": "PlaySoundEffect",
+	  "path": "res://audio/Muffled Cry.wav"
 	},
 	{
 	  "name": "LoadText",

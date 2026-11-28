@@ -12,15 +12,22 @@
 script = ExtResource("1_vrawt")
 audio = Array[AudioStream]([ExtResource("2_awjct"), ExtResource("2_wybf4")])
 
+[node name="ColorRect" type="ColorRect" parent="." unique_id=355460745]
+offset_right = 1155.0
+offset_bottom = 651.0
+color = Color(0.3752416, 0.3022464, 0.2426315, 1)
+
 [node name="letter_to_william" parent="." unique_id=316619854 instance=ExtResource("5_wybf4")]
-offset_left = 908.0
-offset_top = 130.0
-offset_right = 1032.0
-offset_bottom = 247.0
+offset_left = 298.00003
+offset_top = -278.00003
+offset_right = 845.8922
+offset_bottom = 362.51303
+rotation = 1.2532896
 item_id = "letter_to_william"
 button_interaction = "inspect"
 
 [node name="fade_black" parent="." unique_id=1813767706 instance=ExtResource("1_ac27t")]
+visible = false
 offset_left = -44.0
 offset_top = -29.0
 offset_right = 1200.0

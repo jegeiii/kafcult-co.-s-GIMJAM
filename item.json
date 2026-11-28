@@ -149,7 +149,7 @@
 		{
 			"name": "Ritual Book",
 			"count": 0,
-			"description": "An ancient leathered grimoire with a yellow sign in the front cover.",
+			"description": "An incomplete ancient leathered grimoire with a yellow sign in the front cover.",
 			"texture_path": "res://graphics/ritual_book.png"
 		},
 	"ritual_book_after":
@@ -165,5 +165,19 @@
 			"count": 0,
 			"description": "A key to unlock a room you’re not supposed to unlock, not even anyone else. No one is supposed to uncover what’s behind this door.",
 			"texture_path": "res://graphics/key.png"
+		},
+	"mask":
+		{
+			"name": "Porcelain Mask",
+			"count": 0,
+			"description": "The choice is in your hands.",
+			"texture_path": "res://graphics/mask.png"
+		},
+	"logbook":
+		{
+			"name": "Charles's Log",
+			"count": 0,
+			"description": "Records of his activites",
+			"texture_path": "res://graphics/logbook.png"
 		},
 }

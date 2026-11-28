@@ -6,6 +6,8 @@
 [ext_resource type="PackedScene" uid="uid://dlup0ablagb6k" path="res://scenes/flashback_vi.tscn" id="3_wbox3"]
 [ext_resource type="PackedScene" uid="uid://cbsc816fqbrvl" path="res://scenes/hallway.tscn" id="4_2c8ij"]
 [ext_resource type="PackedScene" uid="uid://b27ntf5nuuxjm" path="res://scenes/secret_room.tscn" id="4_5iqp5"]
+[ext_resource type="PackedScene" uid="uid://dimqef8ptr4f4" path="res://scenes/character_container.tscn" id="7_5r2iv"]
+[ext_resource type="PackedScene" uid="uid://cvqlnlldj05ok" path="res://scenes/dialogue_ui.tscn" id="8_5ga14"]
 
 [node name="Act3" type="Node2D" unique_id=680942765]
 script = ExtResource("1_olkmm")
@@ -22,3 +24,10 @@ visible = false
 visible = false
 
 [node name="Act3Main" parent="." unique_id=1824170162 instance=ExtResource("2_0u20r")]
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2101089769]
+layer = 9
+
+[node name="CharacterContainer" parent="CanvasLayer" unique_id=57957316 instance=ExtResource("7_5r2iv")]
+
+[node name="DialogueUI" parent="CanvasLayer" unique_id=1234273672 instance=ExtResource("8_5ga14")]

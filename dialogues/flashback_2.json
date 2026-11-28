@@ -103,7 +103,7 @@
 	},
 	{
 	  "name": "PlaySoundEffects",
-	  "path": "res://audio/Door Unlocking.wav"
+	  "path": "res://audio/Door Closes.wav"
 	},
 	{
 	  "name": "ChangeBackground",
@@ -112,7 +112,7 @@
 	},
 	{
 	  "name": "PlaySoundEffects",
-	  "path": "res://audio/Footsteps.wav",
+	  "path": "res://audio/Footsteps Hurry.wav",
 	},
 	{
 	  "name": "LoadText",
@@ -134,7 +134,7 @@
 	},
 	{
 	  "name": "PlaySoundEffects",
-	  "path": "res://audio/Footsteps.wav",
+	  "path": "res://audio/Footsteps Hurry.wav",
 	},
 	{
 	  "name": "LoadText",
@@ -196,7 +196,7 @@
 	},
 	{
 	  "name": "PlaySoundEffects",
-	  "path": "res://audio/Footsteps.wav",
+	  "path": "res://audio/Footsteps Hurry.wav",
 	},
 	{
 	  "name": "LoadText",
@@ -344,6 +344,10 @@
 	  ]
 	},
 	{
+	  "name": "PlaySoundEffects",
+	  "path": "res://audio/Running to the room then opens the door.wav"
+	},
+	{
 	  "name": "UnloadSprite",
 	  "speaker": "William",
 	  "transition": "fade"
@@ -352,10 +356,6 @@
 	  "name": "UnloadSprite",
 	  "speaker": "Arthur",
 	  "transition": "fade"
-	},
-	{
-	  "name": "PlaySoundEffects",
-	  "path": "res://audio/Door Unlocking.wav"
 	},
 	{
 	  "name": "ChangeBackground",
@@ -531,7 +531,7 @@
 	},
 	{
 	  "name": "PlaySoundEffects",
-	  "path": "res://audio/Footsteps.wav"
+	  "path": "res://audio/Footsteps Hurry.wav"
 	},
 	{
 	  "name": "PlaySoundEffects",
@@ -850,7 +850,7 @@
 	},
 	{
 	  "name": "PlaySoundEffects",
-	  "path": "res://audio/door open.wav"
+	  "path": "res://audio/Light Switch.wav"
 	},
 	{
 	  "name": "LoadText",

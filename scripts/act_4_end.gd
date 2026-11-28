@@ -27,6 +27,7 @@ func fade_out() -> void:
 	await tween.finished
 	
 func _on_dark_screen() -> void:
+	await fade_out()
 	$CanvasLayer/ColorRect.visible = true
 
 func _on_load_bedroom_with_happy_diana() -> void:

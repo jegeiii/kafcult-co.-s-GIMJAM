@@ -31,13 +31,15 @@ func load_character(node: PackedScene, position: String):
 # Character Resources
 var CHARACTER_RESOURCES: Dictionary = {
 	"William": preload("res://resource/william_sprites.tres"),
-	"Diana": preload("res://resource/test_sprites.tres"),
-	"Nathaniel": preload("res://resource/test_sprites.tres"),
+	"Diana": preload("res://resource/diana_sprite.tres"),
+	"Nathaniel": preload("res://resource/nathaniel_sprites.tres"),
 	"Charles": preload("res://resource/charles_sprites.tres"),
 	"Margaret": preload("res://resource/margaret_sprites.tres"),
-	"Arthur": preload("res://resource/test_sprites.tres"),
+	"Arthur": preload("res://resource/blank_sprites.tres"),
 	"Charles’s silhouette": preload("res://resource/charles_sprites.tres"),
-	"Miranda": preload("res://resource/margaret_sprites.tres")
+	"Miranda": preload("res://resource/blank_sprites.tres"),
+	"Nathaniel (The King)": preload("res://resource/nathaniel_sprites.tres"),
+	"The King": preload("res://resource/blank_sprites.tres")
 }
 
 func get_character_resource(name):

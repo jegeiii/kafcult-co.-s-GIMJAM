@@ -58,6 +58,7 @@ func initiate_dialogue(dialogue_path: String) -> void:
 # Signals for special events
 signal TestSpecial
 signal DarkScreen
+signal LoadSecretRoom
 signal LoadBedroomWithHappyDiana
 signal LoadBasementWithHappyDiana
 signal LoadBedroomWithSadDiana
@@ -73,7 +74,8 @@ var SIGNALS: Dictionary = {
 	"LoadBedroomWithSadDiana": LoadBedroomWithSadDiana,
 	"LoadSecretRoomWithNormalDiana": LoadSecretRoomWithNormalDiana,
 	"LoadFinalWithTheKing": LoadFinalWithTheKing,
-	"FinalFadeOut": FinalFadeOut
+	"FinalFadeOut": FinalFadeOut,
+	"LoadSecretRoom": LoadSecretRoom
 }
 
 func initiate_special_effect(name) -> void:

@@ -4,9 +4,26 @@ extends Node
 var current_act: int = 1
 
 func change_act_to(act_number: int) -> void:
+	print("change to act "+ str(act_number))
 	current_act = act_number
 	var next_scene: PackedScene = load("res://scenes/act_"+ str(act_number) +".tscn")
 	
+	InventoryUi.fade_out(1)
+	await get_tree().create_timer(1.5).timeout
+	get_tree().change_scene_to_packed(next_scene)
+	InventoryUi.fade_in(1)
+
+func ending_choice(choice: String):
+	InventoryUi.toggle_inventory(false)
+	get_node("/root/InventoryUi/CanvasLayer/PanelContainer").visible = false
+	
+	var next_scene: PackedScene
+	if choice == "perform" or choice == "complete":
+		next_scene = load("res://scenes/act_4_complete.tscn")
+		
+	elif choice == "end":
+		next_scene = load("res://scenes/act_4_end.tscn")
+		
 	InventoryUi.fade_out(1)
 	await get_tree().create_timer(1.5).timeout
 	get_tree().change_scene_to_packed(next_scene)

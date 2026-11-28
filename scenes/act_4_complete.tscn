@@ -26,6 +26,15 @@ texture = ExtResource("2_4v7bb")
 expand_mode = 1
 stretch_mode = 5
 
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=1714598695]
+unique_name_in_owner = true
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 0)
+
 [node name="CharacterContainer" parent="CanvasLayer" unique_id=57957316 instance=ExtResource("3_87fn5")]
 visible = false
 mouse_filter = 1

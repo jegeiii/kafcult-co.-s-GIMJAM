@@ -29,7 +29,19 @@
 	  "speaker": "Narrator",
 	  "segments": [
 		{
-		  "text": "The scene shifts to a normal, vibrant Blackwood Manor. Inside the grand dining hall, the fire crackles cheerfully in the hearth. William, Nathan, Diana, and their parents are gathered together, smiling and laughing as if the tragedies of the past never happened. For the first time in years, the house feels alive, warm, and whole, the exact family William had always prayed for. ",
+		  "text": "The oppressive darkness fades, replaced by warm golden sunlight streaming through clean, tall windows. The heavy, suffocating air of the haunted mansion is completely gone. ",
+		  "pacing": 0.045,
+		  "style": "narration",
+		  "pause_after": 0.7
+		}
+	  ]
+	},
+	{
+	  "name": "LoadText",
+	  "speaker": "Narrator",
+	  "segments": [
+		{
+		  "text": "Inside the now vibrant Blackwood Manor, in the grand dining hall, the fire crackles cheerfully in the hearth. William, Nathan, Diana, and their parents are gathered together, smiling and laughing as if the tragedies of the past never happened. For the first time in years, the house feels alive, warm, and whole, the exact family William had always prayed for. ",
 		  "pacing": 0.045,
 		  "style": "narration",
 		  "pause_after": 0.7
@@ -45,7 +57,7 @@
 	  "speaker": "Narrator",
 	  "segments": [
 		{
-		  "text": "However, the comforting illusion begins to crack at the edges. Outside the manor’s courtyard, there is no New England forest—only jagged, impossible spires, black stars hanging in a sickly yellow sky, and the dark, endless waters of Lake Hali. It is revealed that this peaceful Blackwood Manor is actually located deep within Carcosa. Everything William sees is nothing more than a gilded cage—an illusion crafted by The King to trap William’s soul in Carcosa forever. ",
+		  "text": "However, the comforting illusion begins to crack at the edges. Outside the manor’s courtyard, there is no New England forest— only jagged, impossible spires, black stars hanging in a sickly yellow sky, and the dark, endless waters of Lake Hali. It is revealed that this peaceful Blackwood Manor is actually located deep within Carcosa. Everything William sees is nothing more than a gilded cage—an illusion crafted by The King to trap William’s soul in Carcosa forever. ",
 		  "pacing": 0.04,
 		  "style": "ominous",
 		  "pause_after": 0.8
@@ -57,16 +69,36 @@
 	  "custom_event_name": "[CUT BACK TO THE REAL WORLD: INSIDE THE ROTTING RITUAL ROOM OF THE TRUE MANSION, WILLIAM'S EMPTY BODY STANDS MOTIONLESS BEFORE THE FINISHED CANVAS, A BLANK PORCELAIN MASK RESTING QUIETLY OVER HIS FACE]"
 	},
 	{
+	  "name": "Special",
+	  "custom_event_name": "LoadSecretRoom"
+	},
+	{
+	  "name": "LoadText",
+	  "speaker": "Narrator",
+	  "segments": [
+		{
+		  "text": "Back in the real world, inside the rotting ritual room of the true mansion, William’s empty body stands motionless before the finished canvas, a blank porcelain mask resting quietly over his face. ",
+		  "pacing": 0.04,
+		  "style": "narration",
+		  "pause_after": 0.8
+		}
+	  ]
+	},
+	{
 	  "name": "LoadText",
 	  "speaker": "Narrator",
 	  "segments": [
 		{
 		  "text": "While his mind sleeps inside a lie, his real body has now become an empty vessel, an actor belonging solely to The King. Beyond the walls of the manor, the landscape of Blackwood Hollow begins to twist and shift as Carcosa starts to manifest, slowly merging with the valley. Dark anomalies grow thicker in the fog, reality bends in unimaginable ways, and The King’s influence over the world becomes ever stronger. ",
 		  "pacing": 0.04,
-		  "style": "ominous",
+		  "style": "narration",
 		  "pause_after": 0.8
 		}
 	  ]
-	}
+	},
+	{
+	  "name": "Special",
+	  "custom_event_name": "DarkScreen"
+	},
   ]
 }

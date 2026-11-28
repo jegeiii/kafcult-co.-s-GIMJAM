@@ -12,7 +12,7 @@
 	},
 	{
 	  "name": "PlaySoundEffect",
-	  "path": "[<BEDROOM DOOR CLOSING>]"
+	  "path": "res://audio/Door Closes.wav"
 	},
 	{
 	  "name": "LoadSprite",
@@ -64,7 +64,7 @@
 	},
 	{
 	  "name": "PlaySoundEffect",
-	  "path": "[<BEDROOM DOOR OPENING>]"
+	  "path": "res://audio/door open.wav"
 	},
 	{
 	  "name": "Special",
@@ -502,7 +502,7 @@
 	},
 	{
 	  "name": "PlaySoundEffect",
-	  "path": "[<BEDROOM DOOR OPENING AND FOOTSTEPS>]"
+	  "path": "res://audio/door open.wav"
 	},
 	{
 	  "name": "LoadText",
@@ -694,7 +694,7 @@
 	},
 	{
 	  "name": "LoadSprite",
-	  "speaker": "William (thoughts)",
+	  "speaker": "William",
 	  "expression": "normal",
 	  "position": "center"
 	},

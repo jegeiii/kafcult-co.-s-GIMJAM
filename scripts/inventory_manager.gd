@@ -211,8 +211,12 @@ func close_inspect():
 	$fade_black/a.fade_in(0.1)
 	$fade_black/a.mouse_filter = MOUSE_FILTER_IGNORE
 
+signal logbook_inspect()
+signal mask_inspect()
 func _on_item_closeup_pressed() -> void:
+	print("closeup pressed")
 	if $item_inspect/item_closeup/Label.text == "letter_to_william":
+		AudioManager.play_sfx("res://audio/Book Page Turn.wav")
 		$item_inspect/item_closeup.texture_normal = load("res://graphics/letter_to_william_opened.png")
 		update_item_closeup_clickmask()
 		await get_tree().create_timer(0.5).timeout
@@ -221,13 +225,18 @@ func _on_item_closeup_pressed() -> void:
 		update_item_closeup_clickmask()
 		$item_inspect/item_closeup/Label.text = "letter_to_william_paper"
 	elif $item_inspect/item_closeup/Label.text == "letter_to_william_paper":
+		AudioManager.play_sfx("res://audio/Book Page Turn.wav")
 		written_paper_clicked.emit()
 		close_inspect()
 		#DialogueManager.initiate_dialogue("res://dialogues/act_1_part_2.json")
 		#scene_lock = false
 	elif $item_inspect/item_closeup/Label.text == "jewelry_box":
 		$item_inspect/item_closeup/pw.visible = true
-
+	elif $item_inspect/item_closeup/Label.text == "logbook":
+		print("closeup pressed")
+		logbook_inspect.emit()
+	elif $item_inspect/item_closeup/Label.text == "mask":
+		mask_inspect.emit()
 #func _on_dialogue_end():
 	#if !scene_lock:
 		#GameManager.change_act_to(2)

@@ -131,13 +131,12 @@ stretch_mode = 5
 
 [node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=1029952824]
 unique_name_in_owner = true
-visible = false
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-color = Color(0, 0, 0, 1)
+color = Color(0, 0, 0, 0)
 
 [node name="TheKing" type="TextureRect" parent="CanvasLayer" unique_id=307827036]
 unique_name_in_owner = true

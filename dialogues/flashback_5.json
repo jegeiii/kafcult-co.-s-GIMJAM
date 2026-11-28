@@ -653,6 +653,10 @@
 	  ]
 	},
 	{
+	  "name": "PlaySoundEffects",
+	  "path": "res://audio/Muffled Cry.wav"
+	},
+	{
 	  "name": "LoadText",
 	  "speaker": "Narrator",
 	  "segments": [

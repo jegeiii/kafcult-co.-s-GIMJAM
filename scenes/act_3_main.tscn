@@ -2,8 +2,6 @@
 
 [ext_resource type="Texture2D" uid="uid://67c5l4t38eks" path="res://graphics/manor_office_with_book.png" id="1_f2p12"]
 [ext_resource type="Script" uid="uid://dcfvbc6e0mwhb" path="res://scripts/act_3_main.gd" id="1_lio8j"]
-[ext_resource type="PackedScene" uid="uid://dimqef8ptr4f4" path="res://scenes/character_container.tscn" id="2_57d65"]
-[ext_resource type="PackedScene" uid="uid://cvqlnlldj05ok" path="res://scenes/dialogue_ui.tscn" id="3_ccm2q"]
 [ext_resource type="PackedScene" uid="uid://ci4sol1vea776" path="res://scenes/clickables.tscn" id="4_bc84x"]
 [ext_resource type="Texture2D" uid="uid://bicspftpu8xxx" path="res://graphics/charles_key.png" id="5_om1hx"]
 [ext_resource type="Texture2D" uid="uid://bhn6y1ptwga4t" path="res://graphics/secret_room_door.png" id="7_5tfrf"]
@@ -43,24 +41,17 @@ script = ExtResource("8_s6m0a")
 
 [node name="dimmer" parent="CanvasLayer/TextureButton" unique_id=1440613432 instance=ExtResource("9_mdlks")]
 
-[node name="CharacterContainer" parent="CanvasLayer" unique_id=57957316 instance=ExtResource("2_57d65")]
-visible = false
-mouse_filter = 1
-
-[node name="DialogueUI" parent="CanvasLayer" unique_id=1234273672 instance=ExtResource("3_ccm2q")]
-visible = false
-mouse_filter = 1
-
 [node name="key" parent="CanvasLayer" unique_id=316619854 instance=ExtResource("4_bc84x")]
-offset_left = 669.0
-offset_top = 120.0
-offset_right = 803.0
-offset_bottom = 225.0
+offset_left = 1190.0
+offset_top = 110.0
+offset_right = 1324.0
+offset_bottom = 215.0
 texture_normal = ExtResource("5_om1hx")
 item_id = "key"
 usable = true
 
 [node name="Keyhole" type="Area2D" parent="." unique_id=1391760634]
+visible = false
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="Keyhole" unique_id=1436849802]
 polygon = PackedVector2Array(150, 73, 18, 66, 38, 600, 169, 543)

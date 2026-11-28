@@ -34,7 +34,7 @@
 	},
 	{
 	  "name": "PlaySoundEffect",
-	  "path": "[<SOUND OF THE DOOR CLOSING>]"
+	  "path": "res://audio/Door Closes.wav"
 	},
 	{
 	  "name": "LoadText",

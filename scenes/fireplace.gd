@@ -22,30 +22,36 @@ func _process(delta: float) -> void:
 func _on_pressed() -> void:
 	release_focus()
 	if InventoryUi.using_item == "water_vial":
+		AudioManager.play_sfx("res://audio/Flames Ignite.wav")
 		water_given = true
 		InventoryUi.using_item = "none"
 		InventoryUi.remove_item("water_vial")
 		give_ink()
 	elif InventoryUi.using_item == "blood":
+		AudioManager.play_sfx("res://audio/Flames Ignite.wav")
 		blood_given = true
 		InventoryUi.using_item = "none"
 		InventoryUi.remove_item("blood")
 		give_ink()
 	elif InventoryUi.using_item == "necklace":
+		AudioManager.play_sfx("res://audio/Flames Ignite.wav")
 		necklace_given = true
 		InventoryUi.using_item = "none"
 		InventoryUi.remove_item("necklace")
 		give_new_book()
 	elif InventoryUi.using_item == "ritual_book_before":
+		AudioManager.play_sfx("res://audio/Flames Ignite.wav")
 		book_given = true
 		InventoryUi.using_item = "none"
 		InventoryUi.remove_item("ritual_book_before")
 		give_new_book()
 	elif InventoryUi.using_item == "ink":
+		AudioManager.play_sfx("res://audio/Flames Ignite.wav")
 		ink_given = true
 		InventoryUi.using_item = "none"
 		give_new_book()
 	elif InventoryUi.using_item == "the_verse":
+		AudioManager.play_sfx("res://audio/Flames Ignite.wav")
 		verse_given = true
 		InventoryUi.using_item = "none"
 		InventoryUi.remove_item("the_verse")

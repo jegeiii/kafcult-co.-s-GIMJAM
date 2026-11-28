@@ -245,11 +245,12 @@ func flashback_3_end():
 
 func parents_bedroom():
 	DialogueManager.dialogue_end.disconnect(parents_bedroom)
-	InventoryUi.add_item($"parent's_bedroom/jewelry_box", $"parent's_bedroom/jewelry_box".item_id)
-	InventoryUi.add_item($"parent's_bedroom/poem", $"parent's_bedroom/poem".item_id)
+	#InventoryUi.add_item($"parent's_bedroom/jewelry_box", $"parent's_bedroom/jewelry_box".item_id)
+	#InventoryUi.add_item($"parent's_bedroom/poem", $"parent's_bedroom/poem".item_id)
 	
 func _on_pw_correct():
 	print("correctt")
+	AudioManager.play_sfx("res://audio/Box Opening.wav")
 	DialogueManager.initiate_dialogue("res://dialogues/act_2_part_12.json")
 	InventoryUi.add_item($"parent's_bedroom/necklace", $"parent's_bedroom/necklace".item_id)
 	$"parent's_bedroom/door".visible = true
@@ -321,7 +322,7 @@ func flashback_5():
 	InventoryUi.fade_in(1)
 	await get_tree().create_timer(1).timeout
 	DialogueManager.initiate_dialogue("res://dialogues/flashback_5.json")
-	#DialogueManager.dialogue_end.connect(flashback_5_end)
+	DialogueManager.dialogue_end.connect(flashback_5_end)
 
 func flashback_5_end():
 	DialogueManager.dialogue_end.disconnect(flashback_5_end)

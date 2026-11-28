@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://cnmik1er7ncjj"]
 
+[ext_resource type="Texture2D" uid="uid://bbvdsam5c4qc5" path="res://graphics/cover.png" id="1_2wh52"]
 [ext_resource type="Script" uid="uid://dk54lv3m5k3em" path="res://scripts/play_button.gd" id="1_i26rj"]
 [ext_resource type="PackedScene" uid="uid://cctqacfflrntm" path="res://scenes/fade_black.tscn" id="2_eiy7p"]
 
@@ -14,7 +15,24 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1165353839]
+layout_mode = 0
+offset_right = 1166.0
+offset_bottom = 659.0
+color = Color(0.4392157, 0.11764706, 0.105882354, 1)
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=2126822941]
+layout_mode = 0
+offset_left = -187.0
+offset_top = -1.0
+offset_right = 1007.0
+offset_bottom = 655.0
+texture = ExtResource("1_2wh52")
+expand_mode = 1
+stretch_mode = 5
+
 [node name="title" type="Label" parent="." unique_id=18409696]
+visible = false
 layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
@@ -36,10 +54,10 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -67.5
-offset_top = 76.0
-offset_right = 67.5
-offset_bottom = 108.0
+offset_left = 353.0
+offset_top = 17.0
+offset_right = 488.0
+offset_bottom = 49.0
 grow_horizontal = 2
 grow_vertical = 2
 text = "PLAY"
@@ -47,10 +65,10 @@ script = ExtResource("1_i26rj")
 
 [node name="fade_black" parent="play_button" unique_id=1813767706 instance=ExtResource("2_eiy7p")]
 layout_mode = 0
-offset_left = -549.0
-offset_top = -420.0
-offset_right = 695.0
-offset_bottom = 282.0
+offset_left = -978.0
+offset_top = -369.0
+offset_right = 266.0
+offset_bottom = 333.0
 
 [node name="Timer" type="Timer" parent="play_button" unique_id=715457754]
 wait_time = 2.0

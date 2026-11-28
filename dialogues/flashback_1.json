@@ -13,13 +13,7 @@
 	},
 	{
 	  "name": "PlaySoundEffect",
-	  "path": "wall_clock_ticking",
-	  "loop": true
-	},
-	{
-	  "name": "PlaySoundEffect",
-	  "path": "china_clinking",
-	  "loop": true
+	  "path": "res://audio/Clock ticks + utensils.wav",
 	},
 	{
 	  "name": "LoadText",
@@ -92,11 +86,6 @@
 		  "pause_after": 0
 		}
 	  ]
-	},
-	{
-	  "name": "StopSound",
-	  "path": "china_clinking",
-	  "scope": "one_plate"
 	},
 	{
 	  "name": "LoadSprite",
@@ -181,10 +170,6 @@
 	  ]
 	},
 	{
-	  "name": "PlaySoundEffect",
-	  "path": "exasperated_sigh"
-	},
-	{
 	  "name": "LoadText",
 	  "speaker": "Margaret",
 	  "segments": [
@@ -234,9 +219,7 @@
 	},
 	{
 	  "name": "PlaySoundEffect",
-	  "path": "china_clinking",
-	  "loop": true,
-	  "scope": "one_plate"
+	  "path": "res://audio/Clock ticks + utensils.wav",
 	},
 	{
 	  "name": "UnloadSprite",
@@ -506,7 +489,7 @@
 	},
 	{
 	  "name": "PlaySoundEffect",
-	  "path": "glass_shattering"
+	  "path": "res://audio/Glass Shatter.wav"
 	},
 	{
 	  "name": "LoadText",
@@ -531,10 +514,6 @@
 		  "pause_after": 0
 		}
 	  ]
-	},
-	{
-	  "name": "StopSound",
-	  "path": "china_clinking"
 	},
 	{
 	  "name": "LoadSprite",
@@ -631,7 +610,7 @@
 	},
 	{
 	  "name": "PlaySoundEffect",
-	  "path": "knife_set_on_table"
+	  "path": "res://audio/Clock ticks + utensils.wav"
 	},
 	{
 	  "name": "UnloadSprite",
@@ -670,7 +649,7 @@
 	},
 	{
 	  "name": "PlaySoundEffect",
-	  "path": "chair_pushed_and_footsteps"
+	  "path": "res://audio/Footsteps Hurry.wav"
 	},
 	{
 	  "name": "LoadText",

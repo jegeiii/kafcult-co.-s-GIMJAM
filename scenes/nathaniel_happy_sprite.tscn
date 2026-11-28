@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://b6j1xlfnuacbt"]
+
+[ext_resource type="Texture2D" uid="uid://d0jouwvcw3gnj" path="res://graphics/nathaniel_happy.png" id="1_ruxrn"]
+
+[node name="NathanielHappySprite" type="TextureRect" unique_id=697537623]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -110.0
+offset_top = -133.0
+offset_right = -1041.0
+offset_bottom = -540.8999
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_ruxrn")
+expand_mode = 1
+stretch_mode = 5

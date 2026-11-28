@@ -15,6 +15,18 @@
 	},
 	{
 	  "name": "LoadText",
+	  "speaker": "Narrator",
+	  "segments": [
+		{
+		  "text": "The moment William stepped inside, he felt a sense of familiarity, as if he had been there before. In the middle of the room, lies a beautiful, yet tragic painting, as if someone sang a song of beauty and sorrow. The painting looks incomplete, on the floorboard near the painting, William found a mask, a familiar porcelain mask. ",
+		  "pacing": 0.05,
+		  "style": "narration",
+		  "pause_after": 0.5
+		}
+	  ]
+	},
+	{
+	  "name": "LoadText",
 	  "speaker": "William",
 	  "segments": [
 		{
@@ -30,24 +42,36 @@
 	  "custom_event_name": "[MEMORIES SUDDENLY FLOOD WILLIAM'S MIND, REVEALING THE MOMENT THAT CHANGED HIS LIFE AND FORCED HIM TO KEEP RUNNING]"
 	},
 	{
-	  "name": "Flashback",
-	  "flashback_id": 7
-	},
-	{
 	  "name": "LoadText",
-	  "speaker": "???",
+	  "speaker": "Narrator",
 	  "segments": [
 		{
-		  "text": "???",
-		  "pacing": 0.5,
-		  "style": "ominous",
-		  "pause_after": 1.5
+		  "text": "Suddenly, memories pour in, the moment from that night, the moment that changed William's life, forcing him to keep running. ",
+		  "pacing": 0.05,
+		  "style": "narration",
+		  "pause_after": 0.5
 		}
 	  ]
 	},
 	{
+	  "name": "Flashback",
+	  "flashback_id": 7
+	},
+	{
 	  "name": "Special",
 	  "custom_event_name": "[WILLIAM GASPS SHARPLY, STUMBLING BACK A STEP FROM THE DUST-COVERED CANVAS AND THE BLANK PORCELAIN MASK RESTING BESIDE IT]"
+	},
+	{
+	  "name": "LoadText",
+	  "speaker": "Narrator",
+	  "segments": [
+		{
+		  "text": "William gasps sharply, stumbling back a step from the dust-covered canvas and the blank porcelain mask resting beside it. ",
+		  "pacing": 0.05,
+		  "style": "narration",
+		  "pause_after": 0.5
+		}
+	  ]
 	},
 	{
 	  "name": "LoadText",
@@ -74,7 +98,7 @@
 		{
 		  "text": "He was trying to finish something. ",
 		  "pacing": 0.065,
-		  "style": "thought",
+		  "style": "ominous",
 		  "pause_after": 0.5
 		}
 	  ]
@@ -86,6 +110,18 @@
 	{
 	  "name": "Special",
 	  "custom_event_name": "[PLAYER INTERACTION: WILLIAM EXAMINES THE BOOK LYING IN THE ROOM AND READS ITS CONTENTS, REVEALING LOGS ABOUT THE RITUAL AND HIS FATHER'S ACTIONS]"
+	},
+	{
+	  "name": "LoadText",
+	  "speaker": "Narrator",
+	  "segments": [
+		{
+		  "text": "Slowly, William looks down at his shaking hands, then back at the hollow eyes of the porcelain mask. ",
+		  "pacing": 0.045,
+		  "style": "narration",
+		  "pause_after": 0.5
+		}
+	  ]
 	},
 	{
 	  "name": "LoadText",
@@ -115,6 +151,30 @@
 	},
 	{
 	  "name": "LoadText",
+	  "speaker": "Narrator",
+	  "segments": [
+		{
+		  "text": "Steeling his nerves, William steps forward to destroy the unfinished canvas and end the cursed ritual once and for all. ",
+		  "pacing": 0.05,
+		  "style": "narration",
+		  "pause_after": 0.4
+		}
+	  ]
+	},
+	{
+	  "name": "LoadText",
+	  "speaker": "Narrator",
+	  "segments": [
+		{
+		  "text": "William grabs the edge of the wooden frame and pulls hard, trying to tear the canvas apart, or smash it against the stone floor. Yet the fabric does not rip, and the wood does not splinter, as if shielded by an invisible force. ",
+		  "pacing": 0.05,
+		  "style": "narration",
+		  "pause_after": 0.4
+		}
+	  ]
+	},
+	{
+	  "name": "LoadText",
 	  "speaker": "William",
 	  "segments": [
 		{
@@ -130,12 +190,36 @@
 	  "custom_event_name": "[A SUFFOCATING WAVE OF HEAT WASHES OVER WILLIAM'S BACK, ACCOMPANIED BY THE SHARP SMELL OF KEROSENE, ASH, AND BURNING FLESH]"
 	},
 	{
+	  "name": "LoadText",
+	  "speaker": "Narrator",
+	  "segments": [
+		{
+		  "text": "Before he can strike it again, a sudden, suffocating wave of heat washes over his back, accompanied by the sharp smell of kerosene, ash, and burning flesh. ",
+		  "pacing": 0.05,
+		  "style": "narration",
+		  "pause_after": 0.4
+		}
+	  ]
+	},
+	{
 	  "name": "PlaySoundEffect",
 	  "path": "res://audio/Flames Ignite.wav"
 	},
 	{
 	  "name": "Special",
 	  "custom_event_name": "[WILLIAM SPINS AROUND, TENSING HIS JAW. NATHANIEL STANDS A FEW PACES BEHIND HIM IN THE SHADOWS, HALF OF HIS FACE AND HAIR ENGULFED IN SILENT, PALE-YELLOW FLAMES. THE FIRE CASTS NO WARMTH, AND HIS EYES STARE CALMLY THROUGH IT WITH A FAMILIAR, PATIENT SMILE]"
+	},
+	{
+	  "name": "LoadText",
+	  "speaker": "Narrator",
+	  "segments": [
+		{
+		  "text": "William spins around, tensing his jaw. Standing just a few paces behind him in the shadows is Nathaniel. Half of his face and hair are engulfed in silent, pale-yellow flames that cast no warmth, his eyes staring calmly through the fire with that familiar, patient smile. ",
+		  "pacing": 0.05,
+		  "style": "narration",
+		  "pause_after": 0.4
+		}
+	  ]
 	},
 	{
 	  "name": "LoadSprite",
@@ -150,22 +234,34 @@
 		{
 		  "text": "Always rushing ahead without thinking, Will. ",
 		  "pacing": 0.065,
-		  "style": "ominous",
+		  "style": "normal",
 		  "pause_after": 0.4
 		},
 		{
 		  "text": "You can’t break what isn't fully anchored to this world. ",
 		  "pacing": 0.06,
-		  "style": "ominous",
+		  "style": "normal",
 		  "pause_after": 0.3
 		},
 		{
 		  "text": "That canvas is bound to another world. Until your mind crosses over and connects to it, nothing in this room can touch it. ",
 		  "pacing": 0.05,
-		  "style": "ominous",
+		  "style": "normal",
 		  "pause_after": 0.5
 		}
 	  ]
+	},
+	{
+	  "name": "LoadSprite",
+	  "speaker": "Nathaniel (The King)",
+	  "expression": "normal",
+	  "position": "right"
+	},
+	{
+	  "name": "LoadSprite",
+	  "speaker": "William",
+	  "expression": "angry",
+	  "position": "left"
 	},
 	{
 	  "name": "LoadText",
@@ -192,32 +288,68 @@
 		{
 		  "text": "To destroy it, you have to wear the mask and complete the rite first. ",
 		  "pacing": 0.06,
-		  "style": "ominous",
+		  "style": "normal",
 		  "pause_after": 0.4
 		},
 		{
-		  "text": "Though... once you stand before Him, why throw it all away? ",
+		  "text": "Though... once you stand before ",
+		  "pacing": 0.065,
+		  "style": "normal",
+		  "pause_after": 0.4
+		},
+		{
+		  "text": "Him",
 		  "pacing": 0.065,
 		  "style": "ominous",
 		  "pause_after": 0.4
 		},
 		{
-		  "text": "Look at this empty, rotting place, Will. Look at everything you broke. Mother, Diana, Walter... even me. ",
+		  "text": ", why throw it all away? ",
+		  "pacing": 0.065,
+		  "style": "normal",
+		  "pause_after": 0.4
+		},
+		{
+		  "text": "Look at this empty, rotting place, Will. Look at everything you broke. Mother, Diana, Walter... ",
 		  "pacing": 0.055,
+		  "style": "normal",
+		  "pause_after": 0.4
+		},
+		{
+		  "text": "even me. ",
+		  "pacing": 0.065,
 		  "style": "ominous",
 		  "pause_after": 0.4
 		},
 		{
 		  "text": "You ran away like a coward and left us all in the dark. ",
 		  "pacing": 0.055,
-		  "style": "ominous",
+		  "style": "normal",
 		  "pause_after": 0.5
 		}
 	  ]
 	},
 	{
+	  "name": "LoadSprite",
+	  "speaker": "William",
+	  "expression": "normal",
+	  "position": "left"
+	},
+	{
 	  "name": "Special",
 	  "custom_event_name": "[NATHANIEL TAKES A SLOW STEP CLOSER, GESTURING TOWARD THE BRUSH AND THE PORCELAIN MASK BESIDE THE CANVAS]"
+	},
+	{
+	  "name": "LoadText",
+	  "speaker": "Narrator",
+	  "segments": [
+		{
+		  "text": "Nathaniel takes a slow step closer, gesturing toward the brush and the porcelain mask beside the canvas. ",
+		  "pacing": 0.05,
+		  "style": "narration",
+		  "pause_after": 0.4
+		}
+	  ]
 	},
 	{
 	  "name": "LoadText",
@@ -226,13 +358,13 @@
 		{
 		  "text": "You want to fix it, don’t you? ",
 		  "pacing": 0.065,
-		  "style": "ominous",
+		  "style": "normal",
 		  "pause_after": 0.3
 		},
 		{
 		  "text": "You want our family whole again, sitting around that dinner table just like before. ",
 		  "pacing": 0.055,
-		  "style": "ominous",
+		  "style": "normal",
 		  "pause_after": 0.4
 		},
 		{

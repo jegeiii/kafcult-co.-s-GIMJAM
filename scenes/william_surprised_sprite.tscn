@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cqka86o48dokl"]
 
-[ext_resource type="Texture2D" uid="uid://burwlsjcqp73u" path="res://graphics/william_surprised.png" id="1_rbwr4"]
+[ext_resource type="Texture2D" uid="uid://dt1oquvq78t3s" path="res://graphics/william_normal.png" id="1_rbwr4"]
 
 [node name="WilliamSurprisedSprite" type="TextureRect" unique_id=2005427691]
 anchors_preset = 15

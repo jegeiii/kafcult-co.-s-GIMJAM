@@ -50,7 +50,6 @@ color = Color(0.1564266, 0, 0, 0.45490196)
 polygon = PackedVector2Array(501, 113, 504, 495, 665, 496, 667, 112)
 
 [node name="door" type="TextureButton" parent="." unique_id=1416184486]
-visible = false
 offset_left = 463.0
 offset_top = 87.0
 offset_right = 708.0

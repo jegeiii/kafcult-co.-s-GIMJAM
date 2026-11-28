@@ -38,33 +38,35 @@ func check_hands():
 
 func _on_heart_pressed() -> void:
 	if InventoryUi.using_item == "knife":
-		
+		AudioManager.play_sfx("res://audio/Painting Rip.wav")
 		DialogueManager.initiate_dialogue("res://dialogues/rip_heart.json")
 		count += 1
 		$heart.visible = false
 
 func _on_eyes_pressed() -> void:
 	if InventoryUi.using_item == "knife":
-		
+		AudioManager.play_sfx("res://audio/Painting Rip.wav")
 		DialogueManager.initiate_dialogue("res://dialogues/rip_eyes.json")
 		count += 1
 		$eyes.visible = false
 
 func _on_hand_l_pressed() -> void:
 	if InventoryUi.using_item == "knife":
+		AudioManager.play_sfx("res://audio/Painting Rip.wav")
 		hands_count += 1
 		check_hands()
 		$handL.visible = false
 
 func _on_hand_r_pressed() -> void:
 	if InventoryUi.using_item == "knife":
+		AudioManager.play_sfx("res://audio/Painting Rip.wav")
 		hands_count += 1
 		check_hands()
 		$handR.visible = false
 
 func _on_head_pressed() -> void:
 	if InventoryUi.using_item == "knife":
-		
+		AudioManager.play_sfx("res://audio/Painting Rip.wav")
 		DialogueManager.initiate_dialogue("res://dialogues/rip_head.json")
 		count += 1
 		$head.visible = false

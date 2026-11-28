@@ -1,0 +1,19 @@
+{
+  "characters": [
+    "Narrator"
+  ],
+  "events": [
+	{
+	  "name": "LoadText",
+	  "speaker": "LOGBOOK",
+	  "segments": [
+		{
+		  "text": "what did he do",
+		  "pacing": 0.03,
+		  "style": "normal",
+		  "pause_after": 0.3
+		}
+	  ]
+	}
+  ]
+}
