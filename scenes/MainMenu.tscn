@@ -64,6 +64,7 @@ text = "PLAY"
 script = ExtResource("1_i26rj")
 
 [node name="fade_black" parent="play_button" unique_id=1813767706 instance=ExtResource("2_eiy7p")]
+visible = false
 layout_mode = 0
 offset_left = -978.0
 offset_top = -369.0

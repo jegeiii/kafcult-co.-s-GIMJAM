@@ -15,7 +15,7 @@ func _ready() -> void:
 	#$AudioStreamPlayer.stream = audio[1]
 	#$AudioStreamPlayer.play()
 	await get_tree().create_timer(1.5).timeout
-	$fade_black.fade_in(1)
+	#$fade_black.fade_in(1)
 
 func _on_dialogue_end():
 	i_dialogue += 1
