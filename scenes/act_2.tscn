@@ -82,7 +82,6 @@ script = ExtResource("6_to5tw")
 [node name="dimmer" parent="transition/door" unique_id=1440613432 instance=ExtResource("7_nxid3")]
 
 [node name="mansion_entrance" type="TextureRect" parent="." unique_id=403601098]
-visible = false
 offset_right = 1152.0
 offset_bottom = 648.0
 texture = ExtResource("8_w3gbn")

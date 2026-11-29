@@ -42,6 +42,7 @@ script = ExtResource("8_s6m0a")
 [node name="dimmer" parent="CanvasLayer/TextureButton" unique_id=1440613432 instance=ExtResource("9_mdlks")]
 
 [node name="key" parent="CanvasLayer" unique_id=316619854 instance=ExtResource("4_bc84x")]
+visible = false
 offset_left = 666.0
 offset_top = 121.0
 offset_right = 800.0
