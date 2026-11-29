@@ -30,6 +30,8 @@ func _ready() -> void:
 	DialogueManager.change_background.connect(change_background)
 	InventoryUi.logbook_inspect.connect(inspect_logbook)
 	InventoryUi.mask_inspect.connect(inspect_mask)
+	DialogueManager.FadeIn.connect(_on_fade_in)
+	DialogueManager.FadeOut.connect(_on_fade_out)
 	
 	# Connect to child signals
 	$SecretRoom.perform.connect(_on_choice_perform)
@@ -140,3 +142,17 @@ func _on_choice_perform():
 func _on_choice_end():
 	$SecretRoom/CanvasLayer/choice.visible = false
 	GameManager.ending_choice("end")
+	
+func _on_fade_in():
+	%ColorRect.color.a = 1.0
+	
+	var tween = create_tween()
+	tween.tween_property(%ColorRect, "color:a", 0.0, 1.0)
+	await tween.finished
+
+func _on_fade_out():
+	%ColorRect.color.a = 0.0
+	
+	var tween = create_tween()
+	tween.tween_property(%ColorRect, "color:a", 1.0, 1.0)
+	await tween.finished

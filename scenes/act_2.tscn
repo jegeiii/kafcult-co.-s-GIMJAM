@@ -82,6 +82,7 @@ script = ExtResource("6_to5tw")
 [node name="dimmer" parent="transition/door" unique_id=1440613432 instance=ExtResource("7_nxid3")]
 
 [node name="mansion_entrance" type="TextureRect" parent="." unique_id=403601098]
+visible = false
 offset_right = 1152.0
 offset_bottom = 648.0
 texture = ExtResource("8_w3gbn")
@@ -440,10 +441,10 @@ button_interaction = "inspect"
 
 [node name="knife" parent="distorted_kids_room" unique_id=511602231 instance=ExtResource("14_iharj")]
 layout_mode = 0
-offset_left = 2021.7312
-offset_top = 178.2386
-offset_right = 2303.418
-offset_bottom = 491.617
+offset_left = 1258.3734
+offset_top = -278.1855
+offset_right = 1540.0602
+offset_bottom = 35.192932
 scale = Vector2(1, 0.5)
 texture_normal = ExtResource("19_cxdll")
 item_id = "knife"
@@ -475,10 +476,10 @@ script = ExtResource("6_to5tw")
 
 [node name="charles_key" parent="distorted_kids_room" unique_id=1177778486 instance=ExtResource("14_iharj")]
 layout_mode = 0
-offset_left = 520.01654
-offset_top = -198.22797
-offset_right = 628.3533
-offset_bottom = -96.61531
+offset_left = 646.68726
+offset_top = -144.92297
+offset_right = 755.024
+offset_bottom = -43.310303
 texture_normal = ExtResource("15_wsk32")
 item_id = "charles_key"
 usable = true

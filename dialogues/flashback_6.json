@@ -86,7 +86,7 @@
 	{
 	  "name": "LoadSprite",
 	  "speaker": "Nathaniel",
-	  "expression": "happy",
+	  "expression": "normal",
 	  "position": "left"
 	},
 	{
@@ -170,7 +170,7 @@
 	{
 	  "name": "LoadSprite",
 	  "speaker": "Nathaniel",
-	  "expression": "normal",
+	  "expression": "surprised",
 	  "position": "left"
 	},
 	{
@@ -302,7 +302,7 @@
 	{
 	  "name": "LoadSprite",
 	  "speaker": "Nathaniel",
-	  "expression": "normal",
+	  "expression": "angry",
 	  "position": "left"
 	},
 	{
@@ -748,10 +748,8 @@
 	  "speaker": "William"
 	},
 	{
-	  "name": "LoadSprite",
-	  "speaker": "Diana",
-	  "expression": "normal",
-	  "position": "center"
+	  "name": "Special",
+	  "custom_event_name": "FadeOut"
 	},
 	{
 	  "name": "LoadText",
@@ -770,12 +768,6 @@
 		  "pause_after": 0
 		}
 	  ]
-	},
-	{
-	  "name": "LoadSprite",
-	  "speaker": "Diana",
-	  "expression": "surprised",
-	  "position": "center"
 	},
 	{
 	  "name": "LoadText",
@@ -820,10 +812,6 @@
 	  ]
 	},
 	{
-	  "name": "UnloadSprite",
-	  "speaker": "Diana"
-	},
-	{
 	  "name": "LoadSprite",
 	  "speaker": "William",
 	  "expression": "surprised",
@@ -840,6 +828,10 @@
 		  "pause_after": 0
 		}
 	  ]
-	}
+	},
+	{
+	  "name": "Special",
+	  "custom_event_name": "FadeIn"
+	},
   ]
 }

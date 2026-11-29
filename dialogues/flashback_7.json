@@ -151,8 +151,19 @@
 	  ]
 	},
 	{
-	  "name": "UnoadSprite",
+	  "name": "UnloadSprite",
 	  "speaker": "Charles",
+	},
+	{
+	  "name": "LoadSprite",
+	  "speaker": "William",
+	  "expression": "normal",
+	  "position": "center"
+	},
+		{
+	  "name": "ChangeBackground",
+	  "path": "res://graphics/kids_room.png",
+	  "receiver": "FlashbackVII/CanvasLayer/SceneBackground"
 	},
 	{
 	  "name": "Special",
@@ -178,6 +189,10 @@
 	  "name": "ChangeBackground",
 	  "path": "res://graphics/transition.png",
 	  "receiver": "FlashbackVII/CanvasLayer/SceneBackground"
+	},
+	{
+	  "name": "UnloadSprite",
+	  "speaker": "William",
 	},
 	{
 	  "name": "PlaySoundEffect",
@@ -222,6 +237,12 @@
 		  "pause_after": 0.5
 		}
 	  ]
+	},
+	{
+	  "name": "LoadSprite",
+	  "speaker": "Charles",
+	  "expression": "normal",
+	  "position": "center"
 	},
 	{
 	  "name": "ChangeBackground",

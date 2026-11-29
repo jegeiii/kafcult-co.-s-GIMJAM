@@ -28,6 +28,13 @@ visible = false
 [node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=2101089769]
 layer = 9
 
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=1973721264]
+unique_name_in_owner = true
+offset_right = 40.0
+offset_bottom = 40.0
+scale = Vector2(29.449766, 16.80514)
+color = Color(0, 0, 0, 0)
+
 [node name="CharacterContainer" parent="CanvasLayer" unique_id=57957316 instance=ExtResource("7_5r2iv")]
 
 [node name="DialogueUI" parent="CanvasLayer" unique_id=1234273672 instance=ExtResource("8_5ga14")]

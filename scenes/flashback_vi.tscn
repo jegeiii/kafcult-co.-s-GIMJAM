@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dlup0ablagb6k"]
 
-[ext_resource type="Texture2D" uid="uid://67c5l4t38eks" path="res://graphics/manor_office_with_book.png" id="3_ky7wb"]
+[ext_resource type="Texture2D" uid="uid://cjtucnlgrujin" path="res://graphics/kids_room.png" id="1_hwi13"]
 
 [node name="FlashbackVI" type="Node2D" unique_id=2059632562]
 
@@ -18,6 +18,6 @@ offset_right = 8.0
 offset_bottom = 86.0
 grow_horizontal = 2
 grow_vertical = 2
-texture = ExtResource("3_ky7wb")
+texture = ExtResource("1_hwi13")
 expand_mode = 1
 stretch_mode = 5

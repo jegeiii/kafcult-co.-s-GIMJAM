@@ -527,6 +527,14 @@
 	  "position": "center"
 	},
 	{
+		"name": "UnloadSprite",
+		"speaker": "William"
+	},
+	{
+		"name": "UnloadSprite",
+		"speaker": "Diana"
+	},
+	{
 	  "name": "LoadText",
 	  "speaker": "Nathaniel",
 	  "segments": [
@@ -595,6 +603,10 @@
 	  "custom_event_name": "[DIANA'S SPRITE IS REPLACED WITH WILLIAM'S SPRITE BESIDE NATHANIEL'S SPRITE]"
 	},
 	{
+		"name": "UnloadSprite",
+		"speaker": "Diana"
+	},
+	{
 	  "name": "LoadSprite",
 	  "speaker": "William",
 	  "expression": "surprised",
@@ -641,6 +653,10 @@
 	  "custom_event_name": "[WILLIAM'S SPRITE IS REPLACED WITH DIANA'S SPRITE BESIDE NATHANIEL'S SPRITE]"
 	},
 	{
+		"name": "UnloadSprite",
+		"speaker": "William"
+	},
+	{
 	  "name": "LoadSprite",
 	  "speaker": "Diana",
 	  "expression": "happy",
@@ -675,6 +691,14 @@
 		  "pause_after": 0.4
 		}
 	  ]
+	},
+	{
+		"name": "UnloadSprite",
+		"speaker": "Diana"
+	},
+	{
+		"name": "UnloadSprite",
+		"speaker": "Nathaniel"
 	},
 	{
 	  "name": "LoadText",

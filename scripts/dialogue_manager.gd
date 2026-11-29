@@ -65,6 +65,8 @@ signal LoadBedroomWithSadDiana
 signal LoadSecretRoomWithNormalDiana
 signal LoadFinalWithTheKing
 signal FinalFadeOut
+signal FadeIn
+signal FadeOut
 
 var SIGNALS: Dictionary = {
 	"TestSpecial": TestSpecial,
@@ -75,7 +77,9 @@ var SIGNALS: Dictionary = {
 	"LoadSecretRoomWithNormalDiana": LoadSecretRoomWithNormalDiana,
 	"LoadFinalWithTheKing": LoadFinalWithTheKing,
 	"FinalFadeOut": FinalFadeOut,
-	"LoadSecretRoom": LoadSecretRoom
+	"LoadSecretRoom": LoadSecretRoom,
+	"FadeIn": FadeIn,
+	"FadeOut": FadeOut
 }
 
 func initiate_special_effect(name) -> void:
