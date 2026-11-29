@@ -5,6 +5,7 @@ var i_dialogue: int
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
+	InventoryUi.toggle_inventory(true)
 	InventoryUi.written_paper_clicked.connect(_on_written_paper_clicked)
 	DialogueManager.dialogue_end.connect(_on_dialogue_end)
 	#$AudioStreamPlayer.stream = audio[0]
